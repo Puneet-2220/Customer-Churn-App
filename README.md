@@ -46,3 +46,4 @@ streamlit run app.py
 Puneet 
 Final-Year AI & Data Science Student
 [GitHub Profile: Puneet-2220](https://github.com/Puneet-2220)
+[Linkdin Profile: Mr-Puneet](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
