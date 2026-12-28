@@ -2,7 +2,7 @@
 
 Streamlit app for predicting telecom customer churn using a trained Scikit-learn preprocessing + XGBoost pipeline (`churn_model_pipeline.pkl`) with SHAP explanations.
 
-[Live Demo](https://customer-churn-app-9turti68mlsgogq4bnddpp.streamlit.app/)
+- [Live Demo](https://customer-churn-app-9turti68mlsgogq4bnddpp.streamlit.app/)
 
 ## Setup
 
