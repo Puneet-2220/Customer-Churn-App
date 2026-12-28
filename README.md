@@ -7,7 +7,7 @@ Streamlit app for predicting telecom customer churn using a trained Scikit-learn
 ## Setup
 
 ```bash
-git clone [https://github.com/Puneet-2220/Customer-Churn-App.git](https://github.com/Puneet-2220/Customer-Churn-App.git)
+git clone https://github.com/Puneet-2220/Customer-Churn-App.git
 cd Customer-Churn-App
 pip install -r requirements.txt
 streamlit run app.py
