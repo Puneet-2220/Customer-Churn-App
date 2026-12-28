@@ -13,7 +13,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-# Author
+## Author
 Puneet 
-* **GitHub:** [Puneet-2220](https://github.com/Puneet-2220)
-* **Linkedin:** [Mr-Puneet](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
+**GitHub:** [Puneet-2220](https://github.com/Puneet-2220)
+**Linkedin:** [Mr-Puneet](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
