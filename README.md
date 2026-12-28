@@ -45,4 +45,4 @@ streamlit run app.py
 👨‍💻 Author
 Puneet 
 * **GitHub:** [Puneet-2220](https://github.com/Puneet-2220)
-* **Linkdin:** [Mr-Puneet](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
+* **Linkedin:** [Mr-Puneet](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
